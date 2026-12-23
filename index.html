@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vinicius Ribeiro Siqueira — Programmer</title>
+<meta name="description" content="Programmer building practical software with TypeScript, React, Electron and Python. English C1, NZ exchange alumnus, looking for remote junior developer / technical support roles.">
+<style>
+  :root{--bg:#0b0f17;--panel:#121826;--panel2:#171f31;--line:#232d44;--text:#e8edf7;--muted:#9aa7c2;--accent:#4cc38a;--accent2:#58a6ff;--warn:#e3b341}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:radial-gradient(1000px 500px at 80% -10%,#16302a 0,transparent 60%),radial-gradient(800px 400px at 0 0,#14243f 0,transparent 55%),var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.6}
+  a{color:var(--accent2);text-decoration:none}a:hover{text-decoration:underline}
+  .wrap{max-width:1060px;margin:0 auto;padding:0 20px}
+  header{padding:72px 0 40px}
+  .tag{display:inline-block;border:1px solid var(--line);background:var(--panel);color:var(--accent);border-radius:999px;padding:4px 14px;font-size:.85rem;font-weight:600;letter-spacing:.02em}
+  h1{font-size:clamp(2.2rem,6vw,3.6rem);line-height:1.1;margin:18px 0 10px}
+  h1 .grad{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .sub{color:var(--muted);font-size:1.15rem;max-width:720px}
+  .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+  .btn{display:inline-block;padding:11px 22px;border-radius:10px;font-weight:600;border:1px solid var(--line);background:var(--panel);color:var(--text)}
+  .btn.primary{background:var(--accent);border-color:var(--accent);color:#06251a}
+  .btn:hover{text-decoration:none;filter:brightness(1.12)}
+  .skills{display:flex;gap:8px;flex-wrap:wrap;margin-top:30px}
+  .chip{background:var(--panel2);border:1px solid var(--line);border-radius:999px;padding:5px 13px;font-size:.88rem;color:var(--muted)}
+  section{padding:34px 0}
+  h2{font-size:1.55rem;margin-bottom:18px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:18px}
+  .card{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:10px;transition:transform .15s,border-color .15s}
+  .card:hover{transform:translateY(-3px);border-color:var(--accent)}
+  .card .icon{font-size:1.9rem}
+  .card h3{font-size:1.25rem}
+  .card p{color:var(--muted);flex:1}
+  .stack{font-size:.85rem;color:var(--accent);font-weight:600}
+  .card .links{display:flex;gap:14px;font-weight:600}
+  .about{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:28px;color:var(--muted)}
+  .about strong{color:var(--text)}
+  footer{border-top:1px solid var(--line);margin-top:30px;padding:28px 0 44px;color:var(--muted);font-size:.95rem}
+  @media(max-width:560px){header{padding:44px 0 24px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <span class="tag">● Open to remote work — junior developer / technical support</span>
+    <h1>Vinicius Ribeiro Siqueira<br><span class="grad">Programmer</span></h1>
+    <p class="sub">I build practical software with TypeScript, React, Electron and Python. English C1 after a 3-month exchange in Levin, New Zealand. By day I run warehouse operations and unofficial IT support at a food distributor — so my code solves real problems, not toy ones.</p>
+    <div class="cta">
+      <a class="btn primary" href="https://github.com/viihproprey/GameShelf">▶ GameShelf on GitHub</a>
+      <a class="btn" href="mailto:ribeirovinicius0507@gmail.com">✉ ribeirovinicius0507@gmail.com</a>
+      <a class="btn" href="https://github.com/viihproprey">GitHub profile</a>
+    </div>
+    <div class="skills">
+      <span class="chip">TypeScript</span><span class="chip">React</span><span class="chip">Electron</span>
+      <span class="chip">Python</span><span class="chip">JavaScript</span><span class="chip">SQLite</span>
+      <span class="chip">Excel automation</span><span class="chip">Zebra / ZPL</span><span class="chip">English C1</span>
+    </div>
+  </header>
+
+  <section>
+    <h2>Projects</h2>
+    <div class="grid">
+      <article class="card">
+        <div class="icon">🎮</div>
+        <h3>GameShelf</h3>
+        <p>Free, open-source desktop game launcher for Windows. Scans Steam, Epic, GOG, Xbox, EA, Ubisoft, Riot, Battle.net, local folders and emulators into one visual library, with playtime tracking, collections and smart search. 100% offline, PT-BR/EN/ES.</p>
+        <div class="stack">Electron · React · TypeScript · SQLite</div>
+        <div class="links"><a href="https://github.com/viihproprey/GameShelf">Repository →</a></div>
+      </article>
+
+      <article class="card">
+        <div class="icon">📦</div>
+        <h3>StockPulse</h3>
+        <p>Inventory operations dashboard that runs entirely in the browser: live search, category and status filters, low-stock alerts, stock-value chart by category, quantity adjustments, CSV import/export and local persistence.</p>
+        <div class="stack">HTML · CSS · Vanilla JS · Canvas</div>
+        <div class="links"><a href="projects/stockpulse/index.html">Live demo →</a><a href="projects/stockpulse/README.md">README</a></div>
+      </article>
+
+      <article class="card">
+        <div class="icon">🏷️</div>
+        <h3>LabelForge</h3>
+        <p>Python CLI that turns a product CSV into print-ready Zebra ZPL labels with Code 128 barcodes, plus an HTML preview sheet you can check before printing. Validates input, catches duplicate SKUs, ships with unit tests.</p>
+        <div class="stack">Python 3 · argparse · unittest</div>
+        <div class="links"><a href="projects/labelforge/README.md">README →</a></div>
+      </article>
+
+      <article class="card">
+        <div class="icon">🥝</div>
+        <h3>NZ Planner</h3>
+        <p>Savings-goal planner for moving to New Zealand: set a target in NZD, your monthly saving in BRL and the exchange rate, and see the timeline, scenarios and a month-by-month progress chart.</p>
+        <div class="stack">HTML · CSS · Vanilla JS · SVG</div>
+        <div class="links"><a href="projects/nz-planner/index.html">Live demo →</a><a href="projects/nz-planner/README.md">README</a></div>
+      </article>
+    </div>
+  </section>
+
+  <section>
+    <h2>About</h2>
+    <div class="about">
+      <p>Selected among <strong>~70,000 students</strong> in São Paulo's <strong>Prontos pro Mundo</strong> program, I spent 3 months studying at <strong>Horowhenua College in Levin, New Zealand</strong> — and came back determined to work internationally.</p>
+      <p style="margin-top:12px">At work I built <strong>GeradorEtiquetas</strong>, a Python tool the team uses daily to generate Zebra labels from spreadsheets, and I handle system diagnostics and automation as the company's unofficial IT support. I like software that removes manual work and survives contact with real users.</p>
+    </div>
+  </section>
+
+  <footer>
+    Vinicius Ribeiro Siqueira · São Miguel Arcanjo, SP, Brazil · <a href="mailto:ribeirovinicius0507@gmail.com">ribeirovinicius0507@gmail.com</a> · <a href="https://github.com/viihproprey">github.com/viihproprey</a><br>
+    All sample data in these projects is fictional.
+  </footer>
+</div>
+</body>
+</html>
